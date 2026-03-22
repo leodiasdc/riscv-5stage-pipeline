@@ -1,5 +1,3 @@
-
-```
 # 🧠 RISC-V 5-Stage Pipeline Processor
 
 This project was developed as part of a **Computer Architecture and Organization Course** at the **University of São Paulo**, with the goal of applying core concepts such as pipelining, hazard handling, and instruction-level parallelism in a practical hardware implementation.
@@ -14,11 +12,11 @@ A modular implementation of a **RISC-V RV32I processor** with a classic **5-stag
 
 Pipeline stages:
 
-1. **IF** – Instruction Fetch  
-2. **ID** – Decode & Register Read  
-3. **EX** – Execute (ALU)  
-4. **MEM** – Memory Access  
-5. **WB** – Write Back  
+1. **IF** – Instruction Fetch
+2. **ID** – Decode & Register Read
+3. **EX** – Execute (ALU)
+4. **MEM** – Memory Access
+5. **WB** – Write Back
 
 ---
 
@@ -43,18 +41,16 @@ Pipeline stages:
 ## 📂 Structure
 
 ```
-
 .
-├── src/          # Hardware source files
+├── src/        # Hardware source files
 └── README.md
-
-````
+```
 
 ---
 
 ## ⚙️ Prerequisites
 
-- Verilator, ModelSim, or VCS  
+- Verilator, ModelSim, or VCS
 
 ---
 
@@ -63,13 +59,10 @@ Pipeline stages:
 ```bash
 git clone https://github.com/leodiasc/riscv-5stage-pipeline.git
 cd riscv-5stage-pipeline/src
-````
+```
 
 ---
 
 ## 📄 License
 
 MIT License
-
-```
-```

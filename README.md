@@ -1,10 +1,8 @@
-```md
 
-
-
+```
 # 🧠 RISC-V 5-Stage Pipeline Processor
 
-This project was developed as part of a **Computer Architecture and Organization Course** from **University of São Paulo**, with the goal of applying core concepts such as pipelining, hazard handling, and instruction-level parallelism in a practical hardware implementation.
+This project was developed as part of a **Computer Architecture and Organization Course** at the **University of São Paulo**, with the goal of applying core concepts such as pipelining, hazard handling, and instruction-level parallelism in a practical hardware implementation.
 
 It serves both as an academic project and as a foundation for further exploration in processor design.
 
@@ -67,6 +65,7 @@ git clone https://github.com/leodiasc/riscv-5stage-pipeline.git
 cd riscv-5stage-pipeline/src
 ````
 
+---
 
 ## 📄 License
 
